@@ -442,7 +442,7 @@
     "legacy_projection": {
       "path": "company.gen3.json",
       "algorithm": "sha256-canonical-json-v1",
-      "sha256": "sha256:07322d3ce90cb534fd7b8cc4802e2b2243463e97a7441d3c4db9b3212e55bfab"
+      "sha256": "sha256:ed4ef799c6710586faf0d6af14b3b6df47248542b8d4e3b203b9d3db6b4cba61"
     }
   }
 }

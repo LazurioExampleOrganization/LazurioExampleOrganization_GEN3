@@ -477,6 +477,54 @@
       "access": {
         "default": "expected",
         "roles": [
+          "*"
+        ]
+      },
+      "branch": "main",
+      "category": "engineering",
+      "notes": "Release probe: Modul založený příkazem lazurio module create (stack bun-service).",
+      "path": "workspace/release-probe",
+      "repo": "git@github.com:LazurioExampleOrganization/release-probe.git",
+      "slug": "release-probe",
+      "source_of_truth": "git-native",
+      "status": "active",
+      "teams": [
+        "workspace"
+      ]
+    },
+    {
+      "access": {
+        "default": "expected",
+        "roles": [
+          "*"
+        ]
+      },
+      "branch": "v3",
+      "category": "engineering",
+      "materialization": "repository_db_mount",
+      "notes": "Release probe: data Modulu v repository-db (LazurioExampleOrganization/release-probe-data, větev v3), připojená jako db/ Modulu workspace/release-probe. Publikace dat je repository-db publish do v3, oddělená od PR kódu Modulu.",
+      "path": "workspace/release-probe/db",
+      "repo": "git@github.com:LazurioExampleOrganization/release-probe-data.git",
+      "repository_db": {
+        "app_writable_path_policy": "repository_db_publish_only",
+        "branch": "v3",
+        "config": "repository-db.yaml",
+        "data_root": "data",
+        "profile": "repository-db-v3",
+        "repo": "LazurioExampleOrganization/release-probe-data",
+        "url": "git@github.com:LazurioExampleOrganization/release-probe-data.git"
+      },
+      "slug": "release-probe-data",
+      "source_of_truth": "repository-db:v3",
+      "status": "active",
+      "teams": [
+        "workspace"
+      ]
+    },
+    {
+      "access": {
+        "default": "expected",
+        "roles": [
           "founder",
           "research-operator"
         ]

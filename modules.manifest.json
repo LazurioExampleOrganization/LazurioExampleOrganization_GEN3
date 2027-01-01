@@ -346,6 +346,55 @@
       }
     },
     {
+      "path": "workspace/tool-loans",
+      "slug": "tool-loans",
+      "space": "workspace",
+      "teams": [
+        "workspace"
+      ],
+      "category": "application",
+      "default_access": "expected",
+      "required_roles": [
+        "*"
+      ],
+      "source_of_truth": "git-native",
+      "status": "active",
+      "notes": "Tool Loans module scaffold for tracking tool loans and return dates.",
+      "git": {
+        "url": "git@github.com:LazurioExampleOrganization/tool-loans.git",
+        "branch": "main"
+      }
+    },
+    {
+      "path": "workspace/tool-loans/db",
+      "slug": "tool-loans-data",
+      "teams": [
+        "workspace"
+      ],
+      "category": "application",
+      "default_access": "expected",
+      "required_roles": [
+        "*"
+      ],
+      "source_of_truth": "repository-db:v3",
+      "status": "active",
+      "notes": "Tool Loans data mounted at workspace/tool-loans/db. Data changes are published separately to the v3 branch of tool-loans-data.",
+      "materialization": "repository_db_mount",
+      "repository_db": {
+        "repo": "LazurioExampleOrganization/tool-loans-data",
+        "url": "git@github.com:LazurioExampleOrganization/tool-loans-data.git",
+        "branch": "v3",
+        "config": "repository-db.yaml",
+        "data_root": "data",
+        "profile": "repository-db-v3",
+        "app_writable_path_policy": "repository_db_publish_only"
+      },
+      "git": {
+        "url": "git@github.com:LazurioExampleOrganization/tool-loans-data.git",
+        "branch": "v3"
+      }
+    },
+    {
       "path": "design-system",
       "slug": "design-system",
       "space": "root",
